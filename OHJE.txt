@@ -1,0 +1,6 @@
+1. Pura ZIP. Luo GitHubissa uusi julkinen repository, esimerkiksi training2027.
+2. Add file > Upload files. Lataa kaikki puretun kansion tiedostot repositoryn juureen. Commit changes.
+3. Settings > Pages > Deploy from a branch > main > / (root) > Save.
+4. Avaa Pagesin näyttämä HTTPS-osoite iPhonen Safarissa. Jaa > Lisää Koti-valikkoon.
+5. Vie varmuuskopio säännöllisesti Asetukset-välilehdeltä.
+Huomaa: harjoitusohjelma on julkinen, jos repository on julkinen. Toteutuneet merkinnät tallennetaan vain laitteelle. Testien henkilökohtaiset lähtöarvot on jätetty pois julkisesta lähdekoodista.
